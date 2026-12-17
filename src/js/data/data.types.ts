@@ -5,6 +5,7 @@ export enum ShowType {
     TV = "TV",
     DEFENDERS = "DEFENDERS",
     WEB = "WEB",
+    NON_MCU = "NON_MCU",
 }
 
 export enum Phase {
@@ -33,7 +34,7 @@ interface Ordering {
 export type ReleaseDate = [number, string | number, number];
 
 export interface FilmData extends BaseShowData, Ordering {
-    type: ShowType.FILM | ShowType.SHORT;
+    type: ShowType.FILM | ShowType.NON_MCU | ShowType.SHORT;
     episodes?: never;
 }
 

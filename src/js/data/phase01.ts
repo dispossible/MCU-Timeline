@@ -1,0 +1,82 @@
+import { Phase, ShowData, ShowType } from "./data.types";
+
+const phase01: ShowData[] = [
+    {
+        type: ShowType.FILM,
+        name: "Iron Man",
+        releaseDate: [2008, 4, 2],
+        watchOrder: 10,
+        phase: Phase.ONE,
+        img: "IronMan1.jpg",
+        notes: "The character of 'James Rhodes' is played by Terrence Howard in this film, who is recast following this film to be played in future appearances by Don Cheadle",
+    },
+    {
+        type: ShowType.FILM,
+        name: "The Incredible Hulk",
+        releaseDate: [2008, 5, 13],
+        watchOrder: 20,
+        phase: Phase.ONE,
+        img: "Hulk1.jpg",
+        notes: "The main character of this film 'Bruce Banner' is played by Edward Norton, who is recast following this film to be played in future appearances by Mark Ruffalo",
+    },
+    {
+        type: ShowType.SHORT,
+        name: "The Consultant",
+        releaseDate: [2011, 8, 13],
+        watchOrder: 30,
+        phase: Phase.ONE,
+        img: "TheConsultant.jpg",
+    },
+    {
+        type: ShowType.FILM,
+        name: "Iron Man 2",
+        releaseDate: [2010, 4, 7],
+        watchOrder: 40,
+        phase: Phase.ONE,
+        img: "IronMan2.jpg",
+    },
+    {
+        type: ShowType.SHORT,
+        name: "A Funny Thing Happened on the Way to Thor's Hammer",
+        releaseDate: [2011, 9, 25],
+        watchOrder: 50,
+        phase: Phase.ONE,
+        img: "ThorsHammer.jpg",
+    },
+    {
+        type: ShowType.FILM,
+        name: "Thor",
+        releaseDate: [2011, 4, 6],
+        watchOrder: 60,
+        phase: Phase.ONE,
+        img: "Thor1.jpg",
+    },
+    {
+        type: ShowType.FILM,
+        name: "Captain America: The First Avenger",
+        releaseDate: [2011, 6, 22],
+        watchOrder: 70,
+        chronologicalOrder: -1000,
+        phase: Phase.ONE,
+        img: "CaptainAmerica1.jpg",
+    },
+    {
+        type: ShowType.SHORT,
+        name: "Agent Carter",
+        releaseDate: [2013, 8, 3],
+        watchOrder: 80,
+        chronologicalOrder: -800,
+        phase: Phase.ONE,
+        img: "AgentCarter.jpg",
+    },
+    {
+        type: ShowType.FILM,
+        name: "The Avengers",
+        releaseDate: [2012, 3, 4],
+        watchOrder: 90,
+        phase: Phase.ONE,
+        img: "Avengers1.jpg",
+    },
+];
+
+export default phase01;

@@ -1,5 +1,5 @@
 import { SortOrder } from "./components/timeline";
-import { FilmData, Phase, ReleaseDate, ShowData, ShowType, TVShowData } from "./data.types";
+import { FilmData, Phase, ReleaseDate, ShowData, ShowType, TVShowData } from "./data/data.types";
 import Episode from "./objects/episode";
 import Show from "./objects/show";
 
@@ -103,6 +103,8 @@ export function formatShowType(type: ShowType): string {
             return "Defenders Saga";
         case ShowType.WEB:
             return "Web Show";
+        case ShowType.NON_MCU:
+            return "Non-MCU";
     }
 }
 

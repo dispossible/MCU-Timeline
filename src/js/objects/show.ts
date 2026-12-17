@@ -1,4 +1,4 @@
-import { EpisodeData, FilmData, Phase, ShowType } from "../data.types";
+import { EpisodeData, FilmData, Phase, ShowType } from "../data/data.types";
 import { formatShowType, markdown, parseDate, writeDate } from "../utils";
 
 export default class Show {
@@ -50,6 +50,20 @@ export default class Show {
         return ``;
     }
 
+    renderNotes(): string {
+        if (this.type === ShowType.NON_MCU) {
+            return `<div class="timeline-notes">
+                This media was not originally released as part of the MCU, but is relevant to have watched for later context. 
+                All events are part of another universe.
+                ${this.notes ? markdown(this.notes) : ``}
+            </div>`;
+        }
+        if (this.notes) {
+            return `<div class="timeline-notes">${markdown(this.notes)}</div>`;
+        }
+        return ``;
+    }
+
     render(index: number, additionalHtml?: string, released?: boolean): string {
         released = released ?? this.released;
         return `<li>
@@ -62,7 +76,7 @@ export default class Show {
                         <div class="timeline-type"> ${formatShowType(this.type)} </div>
                         <h2 class="timeline-title"> ${this.name} </h2>
                         ${this.renderAdditionalHeadings()}
-                        ${this.notes ? `<div class="timeline-notes">${markdown(this.notes)}</div>` : ``}
+                        ${this.renderNotes()}
                         ${additionalHtml ?? ""}
                     </div>
                 </div>

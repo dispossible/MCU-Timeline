@@ -1,7 +1,7 @@
-import mcuData from "../data";
+import mcuData from "../data/data";
 import { formatPhase, formatShowType, parseData } from "../utils";
 import Show from "../objects/show";
-import { Phase, ShowType } from "../data.types";
+import { Phase, ShowType } from "../data/data.types";
 import Episode from "../objects/episode";
 
 const data = parseData(mcuData.shows);

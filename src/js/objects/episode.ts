@@ -1,4 +1,4 @@
-import { EpisodeData, ShowType, TVShowData } from "../data.types";
+import { EpisodeData, ShowType, TVShowData } from "../data/data.types";
 import { markdown, writeShortDate } from "../utils";
 import Show from "./show";
 
