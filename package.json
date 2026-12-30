@@ -46,7 +46,7 @@
         "cssnano": "^7.0.6",
         "eslint": "^9.14.0",
         "eslint-webpack-plugin": "^4.2.0",
-        "html-minifier": "^4.0.0",
+        "html-minifier": "^5.6.4",
         "nodemon": "^3.1.7",
         "npm-run-all": "^4.1.5",
         "postcss": "^8.4.13",
